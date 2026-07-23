@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alptechnologies.github.io/hill-city-movers/sitemap.xml
